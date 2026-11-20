@@ -9,7 +9,7 @@
 ## Phase 0: SSG-Studio Repo Created
 
 Forked the TTS tool from `DeSciXV2/Apps/SSG/TTS/` into a standalone repo:
-- **Location:** `/Users/essam/Documents/Code/PnPproofs/SSG-Studio/`
+- **Location:** `<local path>/PnPproofs/SSG-Studio/`
 - **Initial commit:** `6d67df4` — rebranded to `ssg-studio`, added .gitignore, example SRT
 - Session 0 audio (68MB m4a) is gitignored but present locally
 - GitHub remote creation deferred (`gh` CLI not installed)
@@ -76,7 +76,7 @@ Added `enrichTags(tags, crossRefData)` function — currently a passthrough that
 
 The SSML + tag infrastructure is in place. To verify end-to-end:
 
-1. `cd /Users/essam/Documents/Code/PnPproofs/SSG-Studio && npm install && npm start`
+1. `cd <local path>/PnPproofs/SSG-Studio && npm install && npm start`
 2. Open `http://localhost:3000`
 3. Create a project, add a transcript with `{{C3}}` tags
 4. Synthesize → check that control.json has `tags` and `timepoints` arrays

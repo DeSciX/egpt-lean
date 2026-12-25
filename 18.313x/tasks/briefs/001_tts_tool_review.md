@@ -11,7 +11,7 @@
 
 We are building an AI professor agent (`@professor`) for the 18.313x course (P=NP constructive proof). The professor will deliver interactive, personalized lectures to students. A key component is audio lectures recorded by Essam's AI TAs, delivered via a podcast/RSS feed, with time-synced interactive content in the browser.
 
-The TTS tool at `/Users/essam/Documents/Code/DeSciXV2/Apps/SSG/TTS/app.js` is central to this workflow. It is used to produce the lecture audio drafts. We need to understand it thoroughly before we can:
+The TTS tool at `<local path>/DeSciXV2/Apps/SSG/TTS/app.js` is central to this workflow. It is used to produce the lecture audio drafts. We need to understand it thoroughly before we can:
 
 1. Add cross-reference data tags to the audio content (linking lecture moments to debate events, Lean symbols, historical letters)
 2. Make it an ongoing production tool for generating tagged lecture audio
@@ -36,7 +36,7 @@ The TTS tool at `/Users/essam/Documents/Code/DeSciXV2/Apps/SSG/TTS/app.js` is ce
 - Does it batch process or work interactively?
 
 ### C. Related Files
-- What other files are in the `/Users/essam/Documents/Code/DeSciXV2/Apps/SSG/TTS/` directory?
+- What other files are in the `<local path>/DeSciXV2/Apps/SSG/TTS/` directory?
 - Are there config files, templates, or example inputs?
 - What dependencies does it have? (package.json, APIs, credentials)
 - Is there any connection to the EGPT repo already?
@@ -57,9 +57,9 @@ The TTS tool at `/Users/essam/Documents/Code/DeSciXV2/Apps/SSG/TTS/app.js` is ce
 
 ## Files to Read
 
-- `/Users/essam/Documents/Code/DeSciXV2/Apps/SSG/TTS/app.js` (primary)
+- `<local path>/DeSciXV2/Apps/SSG/TTS/app.js` (primary)
 - Everything else in that `TTS/` directory (package.json, configs, examples, etc.)
-- Scan `/Users/essam/Documents/Code/DeSciXV2/Apps/SSG/` for related context (what is SSG? What else is in the DeSciX app suite?)
+- Scan `<local path>/DeSciXV2/Apps/SSG/` for related context (what is SSG? What else is in the DeSciX app suite?)
 
 ## Success Criteria
 
